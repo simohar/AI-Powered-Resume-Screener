@@ -1,0 +1,2 @@
+Taylor is a Python developer with 2 years of experience building APIs and automation tools.
+Contributed to open source projects on GitHub, wrote technical documentation, and supported developer community workshops.

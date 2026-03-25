@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+nltk
+scikit-learn
+PyPDF2
+python-docx
+plotly
+wordcloud

@@ -1,0 +1,45 @@
+Job description
+Harnessing the Power of Data, Together.
+Solace stands at the forefront of technology and innovation, empowering the world's largest enterprises in their journey towards becoming real-time, data-driven organizations. Our cutting-edge technology intelligently, securely and reliably helps our customers by solving use cases like hybrid cloud integration, IoT connectivity, microservices, and big data distribution.
+The next time you drive a luxury vehicle, order new furniture online, fly in a plane, or do some online banking, your positive experience could be a direct result of our technology, and your hard work!
+
+Overview
+The Junior Developer Advocate – Intern will have the opportunity to work alongside our Developer Relations team to inspire, educate, and empower developers around the world. In this role, you’ll contribute to our developer engagement efforts through automation, community building, technical content creation, and event support. This is an ideal position for someone who enjoys both technical problem-solving and creative outreach to developers.
+
+In This Role, You Will
+•Automate and improve our DevRel operations, especially around developer community engagement and measurement
+•Create and enhance demos, samples, and other technical resources to help developers understand and use our technology
+•Update, maintain, and improve our developer websites and documentation
+•Build and refine developer tutorials and code samples for various programming languages and frameworks
+•Assist in organizing and running developer-focused events, such as workshops, webinars, and hackathons
+•Explore opportunities to creatively leverage AI to improve developer experience and content creation
+•Collaborate closely with product, engineering, and marketing teams to ensure consistent, high-quality developer resources
+
+The Ideal Candidate Is
+•A self-motivated learner who’s passionate about technology, developer tools, and community building
+•Comfortable writing and debugging code (e.g., JavaScript, Python, or similar)
+•A good communicator who can explain technical concepts clearly and engagingly
+•Excited to collaborate with cross-functional teams and contribute to an agile, fast-paced environment
+•Open to experimenting with AI tools and new technologies to improve workflows and developer experiences
+
+Required Skills
+•Basic programming experience (JavaScript, Python, Java, or similar)
+•Understanding of web technologies (HTML, CSS, APIs)
+•Strong written and verbal communication skills
+•Comfortable with open-source contributions and Git/GitHub or other version control systems
+•Interest in developer communities, open source, or event organization
+
+Why You’ll Want to Join Us at Solace
+•You’ll be part of a passionate Developer Relations team and collaborate with some of the smartest individuals in the business
+•Opportunities to build skills in coding, technical writing, content creation, and community engagement
+•A hybrid work model to foster flexibility and inclusion
+•A culture built around our values: craftsmanship, trust, courage, freedom, momentum, humility, and human experience
+•Access to top-tier training resources (LinkedIn Learning, Mentorship program, Solace Academy)
+•We like to keep things fun with social activities, creative projects, and developer-focused initiatives
+•Ranked as one of the top employers on Glassdoor
+
+We understand that experience takes on various shapes and sizes. Not sure you meet all the requirements? We still want to hear from you! Your unique experience could be exactly what we are looking for.
+
+At Solace, we believe that diversity and inclusion drive innovation and growth, both in business and in life. We strive to create an enriching and safe workplace where you can be who you are. If you want to do the best work of your career and feel supported every step of the way, we encourage you to join us!
+
+Accommodations are available upon request for anyone taking part in the hiring process. Let us know how we can help! We thank all candidates for their interest, however, only those selected to continue in the selection process will be contacted.
